@@ -3,22 +3,26 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:18:00Z",
+  "generated_at": "2026-12-16T05:18:16Z",
   "installation_id": "658a87fa-de9f-430c-a39a-e851d59edbbe",
   "integrity_flags": [],
-  "log_head_hash": "d14085e0034a47b21426d7aad48f77af419267a320d9e61c9dfed7c8155b2fbf",
-  "log_head_seq": 10,
-  "previous_commit": "7fb8d9e98ed17f59af49b43b6217c86759d9281f",
-  "previous_snapshot_hash": "872a68a1857de507e9f8df3e2a3c779ba0995c90cc2c326209d46d387bc7ffce",
+  "log_head_hash": "b33422e85f759707c6e9551b067d8260f7861998160fc56e9372dd2d1946e956",
+  "log_head_seq": 12,
+  "previous_commit": "d79561775fff3014dc2980f3efd42732ec3979a4",
+  "previous_snapshot_hash": "171b4616a609db6d61bce617dea472b23ad3b9f42a645f801668245abe12e8e0",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "a30b4254-bc9b-4961-954b-dfa6a4fefa1e",
+  "snapshot_id": "f2298725-8fb8-459d-9898-b10bb955916d",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-16T04:35:31Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-16T05:18:16Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -53,7 +57,7 @@
           },
           {
             "activity_id": "m1-doubling",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -116,12 +120,15 @@
           },
           {
             "activity_id": "m1-valid-anagram",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 8,
+        "activities_passed": 9,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m1-big-o-hashing"
@@ -575,11 +582,12 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 63
+    "xp_total": 71
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
     "work/m1-big-o-hashing/m1-fix-duplicate.py",
-    "work/m1-big-o-hashing/m1-two-sum.py"
+    "work/m1-big-o-hashing/m1-two-sum.py",
+    "work/m1-big-o-hashing/m1-valid-anagram.py"
   ]
 }
